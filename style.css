@@ -1,5 +1,4 @@
 
-
 body {
     margin: 0;
     font-family: Arial;
@@ -9,7 +8,7 @@ body {
   }
   
   .top-bar {
-    background: white;
+    background: gray;
     color: #333;
     display: flex;
     justify-content: space-between;
